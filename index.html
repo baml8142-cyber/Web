@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كرين ديزاين | أحمد أمين</title>
+<meta name="description" content="تصميم لشركات المقاولات والمعدات، بعين واحد من الموقع.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/alexandria/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/alexandria/700.css">
+<style>
+:root{--yellow:#f6bd16;--ink:#17171a;--paper:#fbfaf6;--muted:#5d5b55;--line:#d9d5c9}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Alexandria,Tahoma,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.8;font-size:17px}
+.wrap{max-width:1040px;margin:auto;padding-inline:22px}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+.hero{background:var(--yellow);overflow:hidden}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px;font-size:15px}
+nav b{font-size:17px}
+nav div{display:flex;gap:18px}
+nav a{text-decoration:none;padding-block:8px}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.top{display:grid;align-items:end;gap:12px}
+.copy{padding-block:28px 12px}
+h1{font-size:clamp(46px,13vw,92px);line-height:1.2;font-weight:700}
+.copy p{font-size:19px;max-width:30ch;margin-block:14px 26px}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:13px 26px;font-weight:700;border-radius:4px}
+.btn[hidden]{display:none}
+.btn:hover{background:#38383d}
+.crane{display:block;width:100%;max-width:520px;margin-inline:auto}
+.trolley{animation:move 9s ease-in-out infinite alternate}
+@keyframes move{from{transform:translateX(0)}to{transform:translateX(105px)}}
+@media (prefers-reduced-motion:reduce){.trolley{animation:none}html{scroll-behavior:auto}}
+section{padding-block:64px}
+h2{font-size:clamp(28px,6vw,40px);line-height:1.4;margin-bottom:18px}
+.about p{max-width:60ch}
+.about p+p{margin-top:14px}
+dl{margin-top:34px;border-top:2px solid var(--ink)}
+dl div{display:grid;grid-template-columns:minmax(120px,1fr) 2fr;gap:18px;padding-block:15px;border-bottom:1px solid var(--line)}
+dt{font-weight:700}
+dd{color:var(--muted)}
+.work{background:var(--ink);color:#fff}
+.work .intro{color:#c9c6bd;max-width:55ch;margin-bottom:30px}
+.grid{display:grid;gap:26px}
+.item svg{display:block;width:100%;background:#232327;border-radius:4px}
+.item h3{font-size:19px;margin-top:14px}
+.item p{color:#c9c6bd;font-size:15px}
+.item span{color:var(--yellow);font-size:14px;font-weight:700}
+.contact{background:var(--yellow)}
+.contact p{max-width:46ch;margin-bottom:24px}
+footer{padding-block:22px;font-size:14px;color:var(--muted)}
+@media (min-width:760px){
+ .top{grid-template-columns:1fr 1.05fr}
+ .copy{padding-block:40px 80px}
+ .grid{grid-template-columns:repeat(3,1fr)}
+ section{padding-block:88px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <nav><b>أحمد أمين</b><div><a href="#about">عني</a><a href="#work">أعمالي</a><a href="#contact">تواصل</a></div></nav>
+  <div class="top">
+   <div class="copy">
+    <h1>كرين ديزاين</h1>
+    <p>تصميم لشركات المقاولات والمعدات، بعين واحد من الموقع.</p>
+    <a class="btn" href="#work">شوف أعمالي</a>
+   </div>
+   <svg class="crane" viewBox="0 0 400 400" role="img" aria-label="رسم لونش برجي شايل لوحة تصميم" fill="none" stroke="#17171a" stroke-width="3" stroke-linejoin="round">
+    <path d="M286 400V96M314 400V96M286 380l28-28-28-28 28-28-28-28 28-28-28-28 28-28-28-28 28-28"/>
+    <path d="M18 96H386M18 78H286M18 78v18M18 96l18-18 18 18 18-18 18 18 18-18 18 18 18-18 18 18 18-18 18 18 18-18 18 18 18-18 18 18 16-18"/>
+    <path d="M286 96l14-66 14 66M300 30L90 78M300 30l84 66"/>
+    <rect x="346" y="96" width="36" height="36" fill="#17171a"/>
+    <path d="M256 100h28v32h-22l-6-12z" fill="#17171a"/>
+    <g class="trolley">
+     <path d="M52 100h36" stroke-width="8"/>
+     <path d="M62 102v92M78 102v92M70 194l-40 34M70 194l40 34" stroke-width="2"/>
+     <circle cx="70" cy="194" r="7" fill="#17171a"/>
+     <rect x="20" y="228" width="100" height="84" fill="#fbfaf6"/>
+     <path d="M36 294C44 240 92 300 104 246"/>
+     <path d="M36 294l6-42M104 246l-8 46" stroke-width="1.5"/>
+     <g fill="#f6bd16" stroke-width="2"><rect x="31" y="289" width="10" height="10"/><rect x="99" y="241" width="10" height="10"/><circle cx="42" cy="252" r="4"/><circle cx="96" cy="292" r="4"/></g>
+    </g>
+   </svg>
+  </div>
+ </div>
+</header>
+
+<main>
+<section class="about" id="about"><div class="wrap">
+ <h2>من كابينة الونش للتصميم</h2>
+ <p>أنا أحمد أمين، مشغل ونش برجي. قبل الونش اشتغلت نجار مسلح وفي المساحة، فعارف الموقع من الأرض لحد فوق.</p>
+ <p>دلوقتي بدرس ديزاين، وبركز على المجال اللي أعرفه: شركات المقاولات والمعدات.</p>
+ <dl>
+  <div><dt>الأوناش البرجية</dt><dd>من 2021 لحد دلوقتي</dd></div>
+  <div><dt>قبل كده</dt><dd>نجارة مسلحة ومساحة</dd></div>
+  <div><dt>برامج</dt><dd>أوتوكاد</dd></div>
+  <div><dt>بدرس حاليًا</dt><dd>الديزاين والأوتوميشن الصناعي</dd></div>
+ </dl>
+</div></section>
+
+<section class="work" id="work"><div class="wrap">
+ <h2>أعمالي</h2>
+ <p class="intro">لسه في أول الطريق. دي المشاريع اللي شغال عليها، وكل مشروع يخلص هينزل هنا.</p>
+ <!-- لما تخلص تصميم: امسح الـ svg وحط مكانه <img src="اسم-الصورة.jpg" alt="وصف" style="width:100%"> وغيّر كلمة قريبًا -->
+ <div class="grid">
+  <article class="item">
+   <svg viewBox="0 0 300 200" fill="none" stroke="#f6bd16" stroke-width="3" aria-hidden="true"><path d="M60 150h105l14-38h-54l-10-34H82v34H60z"/><circle cx="84" cy="152" r="18"/><circle cx="150" cy="152" r="18"/><path d="M179 122l38 10 26-8v32h-28z"/></svg>
+   <h3>كتاب تلوين معدات البناء</h3><p>رسومات للأطفال، أولها الونش البرجي.</p><span>قريبًا</span>
+  </article>
+  <article class="item">
+   <svg viewBox="0 0 300 200" fill="none" stroke="#f6bd16" stroke-width="3" aria-hidden="true"><rect x="60" y="62" width="130" height="78"/><path d="M100 140v22h140V84h-50M78 118l22-34 22 34zM136 92h36M136 108h24"/></svg>
+   <h3>هوية لشركة مقاولات</h3><p>لوجو وكارت شخصي، نموذج تدريبي.</p><span>قريبًا</span>
+  </article>
+  <article class="item">
+   <svg viewBox="0 0 300 200" fill="none" stroke="#f6bd16" stroke-width="3" aria-hidden="true"><path d="M70 50l54 14v100l-54-14zM124 64l54-14v100l-54 14zM178 50l54 14v100l-54-14zM84 78l26 7M84 94l26 7M192 78l26 7M192 94l26 7"/></svg>
+   <h3>بروشور تأجير معدات</h3><p>مطوية ثلاثية، نموذج تدريبي.</p><span>قريبًا</span>
+  </article>
+ </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+ <h2>عندك شغل محتاج تصميم؟</h2>
+ <p id="msg">بيانات التواصل هتنزل هنا قريبًا.</p>
+ <a class="btn" id="mail" hidden>ابعتلي إيميل</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">كرين ديزاين، أحمد أمين</div></footer>
+
+<script>
+// اكتب إيميلك بين العلامتين، والزرار هيظهر لوحده
+const EMAIL = "Baml8142@gmail.com";
+
+if (EMAIL) {
+  const a = document.getElementById("mail");
+  a.href = "mailto:" + EMAIL;
+  a.hidden = false;
+  document.getElementById("msg").textContent = "ابعتلي فكرتك على " + EMAIL;
+}
+</script>
+</body>
+</html>
